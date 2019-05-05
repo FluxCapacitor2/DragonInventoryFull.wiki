@@ -1,0 +1,1 @@
+Welcome to the DragonInventoryFull wiki! For configuration help, go to the `Configuration` page.
